@@ -1,0 +1,154 @@
+{
+ "note": "lam 扫描: ckpt=opcep_full.pt, steps=200, lr=3e-4, LoRA rank=8, 目标场景C V2X 5.9GHz/120kmh; 源场景A 3.5GHz/60kmh. smoke: 短预算 base (opcep_corr_smoke.pt), lam=1.0",
+ "lam_sweep_full_model": {
+  "0.0": {
+   "target_zero_shot": [
+    -5.31,
+    2.96,
+    5.18,
+    3.06
+   ],
+   "target_adapted": [
+    -12.7,
+    3.61,
+    9.28,
+    11.43
+   ],
+   "target_gain_k0_db": 7.39,
+   "source_before": [
+    -21.18,
+    -11.31,
+    -6.82,
+    -4.3
+   ],
+   "source_after": [
+    -14.82,
+    0.2,
+    7.08,
+    10.4
+   ],
+   "source_forget_k0_db": 6.35,
+   "source_forget_k1_db": 11.51,
+   "wall_clock_s": 4.5
+  },
+  "0.3": {
+   "target_zero_shot": [
+    -5.31,
+    2.96,
+    5.18,
+    3.06
+   ],
+   "target_adapted": [
+    -10.98,
+    2.34,
+    4.56,
+    3.33
+   ],
+   "target_gain_k0_db": 5.68,
+   "source_before": [
+    -21.18,
+    -11.31,
+    -6.82,
+    -4.3
+   ],
+   "source_after": [
+    -19.0,
+    -11.2,
+    -6.74,
+    -4.24
+   ],
+   "source_forget_k0_db": 2.17,
+   "source_forget_k1_db": 0.11,
+   "wall_clock_s": 3.9
+  },
+  "1.0": {
+   "target_zero_shot": [
+    -5.31,
+    2.96,
+    5.18,
+    3.06
+   ],
+   "target_adapted": [
+    -8.99,
+    2.44,
+    4.63,
+    3.39
+   ],
+   "target_gain_k0_db": 3.68,
+   "source_before": [
+    -21.18,
+    -11.31,
+    -6.82,
+    -4.3
+   ],
+   "source_after": [
+    -19.84,
+    -11.23,
+    -6.75,
+    -4.27
+   ],
+   "source_forget_k0_db": 1.33,
+   "source_forget_k1_db": 0.09,
+   "wall_clock_s": 3.9
+  },
+  "3.0": {
+   "target_zero_shot": [
+    -5.31,
+    2.96,
+    5.18,
+    3.06
+   ],
+   "target_adapted": [
+    -7.4,
+    2.5,
+    4.68,
+    3.38
+   ],
+   "target_gain_k0_db": 2.09,
+   "source_before": [
+    -21.18,
+    -11.31,
+    -6.82,
+    -4.3
+   ],
+   "source_after": [
+    -20.74,
+    -11.26,
+    -6.78,
+    -4.29
+   ],
+   "source_forget_k0_db": 0.43,
+   "source_forget_k1_db": 0.05,
+   "wall_clock_s": 4.1
+  }
+ },
+ "short_budget_base": {
+  "ckpt": "checkpoints/opcep_corr_smoke.pt",
+  "lam_anchor": 1.0,
+  "target_zero_shot": [
+   -6.39,
+   2.61,
+   5.78,
+   2.46
+  ],
+  "target_adapted": [
+   -7.34,
+   2.12,
+   5.3,
+   2.7
+  ],
+  "target_gain_k0_db": 0.94,
+  "source_before": [
+   -18.37,
+   -11.16,
+   -7.08,
+   -4.57
+  ],
+  "source_after": [
+   -14.37,
+   -11.15,
+   -7.09,
+   -4.57
+  ]
+ }
+}

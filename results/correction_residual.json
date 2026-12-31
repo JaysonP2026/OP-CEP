@@ -1,0 +1,30 @@
+{
+  "metric": "pilot residual energy at pilot positions, k=0 slot (dB)",
+  "checkpoint": "checkpoints/opcep_full.pt",
+  "seed": 7,
+  "n_windows": 960,
+  "posterior_samples_M": 8,
+  "x0_std": 0.5,
+  "causal_hist": false,
+  "pilot_residual_off_db": -22.323886491666507,
+  "pilot_residual_on_db": -25.350983272275286,
+  "nmse_off_db_per_horizon": [
+    -17.53519416920204,
+    -10.612278979262703,
+    -6.693227149706019,
+    -4.088956300869997
+  ],
+  "nmse_on_db_per_horizon": [
+    -20.97043518212685,
+    -11.536400421883064,
+    -7.171634433754199,
+    -4.494296041149686
+  ],
+  "paper_values": {
+    "off_db": -22.33,
+    "on_db": -25.36,
+    "source": "training/README.md L223 (original 30k-step run)"
+  },
+  "note": "eval windows replicate the original run's rng consumption order; torch sampling generator re-seeded (state differs from post-training), M=8 posterior-mean statistics equivalent over the 960 windows. Paper main-table NMSE (-21.29 dB) comes from sweeps_main.json (N=480, opcep_sweeps.py); the <=0.5 dB difference vs this N=960 eval is the window-sampling effect documented in Table tab:windows.",
+  "timestamp": "2026-12-23 16:01:07 +0800"
+}

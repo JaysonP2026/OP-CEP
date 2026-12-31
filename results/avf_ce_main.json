@@ -1,0 +1,28 @@
+{
+ "protocol": "same-protocol AVF-CE reproduction; temporal sparse_paths 60km/h; density/SNR randomized; UNet1D 1.49M; batch256 lr3e-4 EMA0.999; eval = main-table windows N=480, SNR=20, d=1/4, k=0",
+ "lmmse_check_db": -23.19,
+ "trajectory": {
+  "400_steps": {
+   "nfe1": -4.08,
+   "nfe4": -7.63,
+   "nfe20": -8.56,
+   "note": "ema0.99 smoke"
+  },
+  "6000_steps": {
+   "nfe1": -7.62,
+   "nfe4": -14.66,
+   "nfe20": -16.09
+  },
+  "12000_steps": {
+   "nfe1": -6.88,
+   "nfe4": -16.67,
+   "nfe20": -18.76
+  },
+  "30000_steps": {
+   "nfe1": -1.11,
+   "nfe4": -16.78,
+   "nfe20": -20.03
+  }
+ },
+ "conclusion": "1-NFE endpoint map peaks at 6k then collapses (-7.62 -> -1.11); multi-NFE improves monotonically. OP-CEP same-objective same-budget 1-NFE = -21.29."
+}

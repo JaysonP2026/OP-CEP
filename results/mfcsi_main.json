@@ -1,0 +1,37 @@
+{
+ "protocol": "MeanFlow-CSI reproduction; TemporalUNet(k_pred=2) 1.63M; genie history, no pilot obs, pure Gaussian source; meanflow fm=end=0.25; 30k steps batch256 lr3e-4 EMA0.999; eval = main-table windows N=480 SNR=20 d=1/4, posterior mean M=8",
+ "genie_hist": {
+  "nfe1": [
+   -2.99,
+   -0.25,
+   0.95
+  ],
+  "nfe4": [
+   -6.98,
+   -3.65,
+   -1.65
+  ]
+ },
+ "causal_lmmse_hist": {
+  "nfe1": [
+   -2.75,
+   -0.15,
+   0.91
+  ],
+  "nfe4": [
+   -6.25,
+   -3.17,
+   -1.35
+  ]
+ },
+ "reference_opcep_1nfe": [
+  -11.97,
+  -7.33,
+  -4.51
+ ],
+ "reference_lmmse_ar": [
+  -8.21,
+  -2.93,
+  -0.15
+ ]
+}

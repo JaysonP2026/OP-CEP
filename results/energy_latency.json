@@ -1,0 +1,29 @@
+{
+ "ckpt": "checkpoints/opcep_full.pt",
+ "energy_score": {
+  "M8": {
+   "per_horizon": [
+    0.53,
+    1.7474,
+    3.0252,
+    4.2132
+   ],
+   "mean": 2.3789
+  },
+  "M16": {
+   "per_horizon": [
+    0.5179,
+    1.7238,
+    2.9904,
+    4.1697
+   ],
+   "mean": 2.3504
+  }
+ },
+ "latency_ms": {
+  "nfe1_batch1": 4.902,
+  "nfe20_batch1": 79.11,
+  "m8_posterior_batch1": 39.12,
+  "nfe1_batch64_amortized": 0.0858
+ }
+}
